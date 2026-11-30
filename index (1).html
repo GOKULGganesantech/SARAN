@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASV – Rolex watches</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf8;--surface:#fff;--ink:#14171c;--mute:#5d636b;--line:#e1e1dc;--green:#8f6a14;--on-green:#fff;--gold:#c9a24b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101215;--surface:#181b20;--ink:#f0ece2;--mute:#9da3ab;--line:#2a2f36;--green:#d4b062;--on-green:#1a1405;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101215;--surface:#181b20;--ink:#f0ece2;--mute:#9da3ab;--line:#2a2f36;--green:#d4b062;--on-green:#1a1405;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Jost',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.serif,h1,h2,.brand,.price,h3{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+.bar{display:flex;align-items:center;gap:14px;padding:12px 0}.brand{font-weight:600;font-size:1.7rem;letter-spacing:.02em;margin-right:auto}
+.search{flex:1 1 220px;max-width:320px;padding:9px 14px;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+.cartbtn{border:0;background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:4px;font-weight:500;cursor:pointer}
+.hb{background:radial-gradient(circle at 75% 45%,#2b2412 0%,#101215 60%);color:#f0ece2}
+.hgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;max-width:1100px;margin:0 auto;padding:56px 20px 64px}
+.hb h1{font-size:clamp(3.4rem,9vw,6.2rem);line-height:.92;font-weight:500;margin:0 0 18px}.hb p{color:#b9b4a6;max-width:42ch;font-size:1.1rem;margin:0 0 26px}
+.btn{display:inline-block;border:0;background:var(--green);color:var(--on-green);padding:12px 24px;border-radius:4px;font-weight:500;cursor:pointer;text-decoration:none}
+.hb .btn{background:#c9a24b;color:#1a1405}.hb .btn.alt{background:transparent;border:1px solid #c9a24b;color:#e7cf8f;margin-left:8px}
+.hart{position:relative;height:430px}.hart svg{position:absolute;width:auto;filter:drop-shadow(0 20px 24px rgba(0,0,0,.55))}
+.strip{border-bottom:1px solid var(--line)}.strip .wrap{display:flex;justify-content:space-between;gap:6px 24px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;color:var(--mute);font-size:.95rem}
+h2.sec{font-size:2.3rem;font-weight:500;margin:44px 0 6px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 22px}
+.chip{border:1px solid var(--line);background:var(--surface);padding:7px 18px;border-radius:999px;cursor:pointer}.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;padding-bottom:40px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(0,0,0,.16)}
+.tile{height:230px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#3a2f15 0%,#15171b 70%)}.tile svg{height:200px;width:auto}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:3px;flex:1}.body h3{margin:0;font-size:1.45rem;font-weight:600;line-height:1.15}
+.meta{font-size:.85rem;color:var(--mute)}.body p{margin:0;color:var(--mute);font-size:.92rem;flex:1}
+.buy{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.price{font-weight:600;font-size:1.4rem}
+.add{border:1px solid var(--green);background:transparent;color:var(--green);padding:6px 16px;border-radius:4px;font-weight:500;cursor:pointer}.add:hover{background:var(--green);color:var(--on-green)}
+.empty{grid-column:1/-1;color:var(--mute);padding:30px 0}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;padding:8px 0 56px}.why h3{font-size:1.5rem;margin:0 0 4px}.why p{margin:0;color:var(--mute)}
+footer{background:#0c0e10;color:#9da3ab;padding:32px 0;font-size:.9rem}footer .brand{color:#f0ece2;font-size:1.5rem}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:20}
+.scrim.on{display:block}
+aside{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--surface);z-index:21;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 16px) 18px calc(env(safe-area-inset-bottom,0px) + 16px)}
+aside.on{transform:none}
+aside header{position:static;display:flex;justify-content:space-between;align-items:center;background:none;border:0;padding:0 0 10px}
+aside h2{margin:0;font-size:1.3rem}
+.x{border:0;background:none;font-size:1.6rem;cursor:pointer;line-height:1}
+.items{flex:1;overflow:auto}
+.line{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:none;cursor:pointer}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:1.15rem;padding:14px 0}
+label{display:block;font-size:.9rem;margin:10px 0 4px}
+.f{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.err{color:#c0392b;font-size:.85rem;min-height:1.2em}
+@media (max-width:760px){.hgrid{grid-template-columns:1fr;padding-top:36px}.hart{height:330px}.search{order:3;max-width:none;flex-basis:100%}}
+@media (prefers-reduced-motion:reduce){aside,.card{transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="wrap bar"><div class="brand">ASV</div>
+<input class="search" id="q" type="search" placeholder="Search Submariner, Daytona…" aria-label="Search watches">
+<button class="cartbtn" id="open" aria-label="Open reservations">Reservations (<span id="count">0</span>)</button></div></header>
+<section class="hb"><div class="hgrid"><div>
+<h1>Time,<br>well kept.</h1>
+<p>Rolex Submariner, Datejust, Daytona and more. Each watch is checked, boxed and delivered insured.</p>
+<a class="btn" href="#shop">View the collection</a><a class="btn alt" href="#why">Why ASV</a></div>
+<div class="hart" id="hart" aria-hidden="true"></div></div></section>
+<div class="strip"><div class="wrap"><span>Box and papers included</span><span>Insured delivery</span><span>Reserve online, pay by transfer</span></div></div>
+<main class="wrap"><section id="shop"><h2 class="sec">The collection</h2>
+<div class="chips" id="chips" role="group" aria-label="Collections"></div><div class="grid" id="grid"></div></section>
+<section id="why"><h2 class="sec">Why ASV</h2><div class="why">
+<div><h3>Authenticity check</h3><p>Every watch is inspected by a watchmaker before it is listed.</p></div>
+<div><h3>Insured delivery</h3><p>Tracked and insured from our door to yours.</p></div>
+<div><h3>Papers and history</h3><p>Box, papers and service records come with the watch.</p></div></div></section></main>
+<footer><div class="wrap"><div class="brand">ASV</div><p>Independent demo store. Not affiliated with or endorsed by Rolex SA. Rolex and its model names belong to their owners. Prices are indicative samples.</p></div></footer>
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" aria-label="Reservations" aria-hidden="true"><header><h2 id="dtitle">Your reservations</h2><button class="x" id="close" aria-label="Close">×</button></header><div class="items" id="items"></div><div id="foot"></div></aside>
+<script>
+const P=[
+{id:1,n:'Submariner Date',c:'Dive',p:1150000,s:'Oystersteel · 41 mm · Black dial',o:{c:'#c9ced4',d:'#0d0d0d',b:'#15171a',m:'#f2f2f2',dt:1,t:1}},
+{id:2,n:'Submariner Date, green',c:'Dive',p:1290000,s:'Oystersteel · 41 mm · Green bezel',o:{c:'#c9ced4',d:'#0b4a2e',b:'#0b6a3c',m:'#f2f2f2',dt:1,t:1}},
+{id:3,n:'Sea-Dweller',c:'Dive',p:1380000,s:'Oystersteel · 43 mm · Black dial',o:{c:'#b9bfc6',d:'#0a0a0a',b:'#0a0a0a',m:'#f2f2f2',dt:1,t:1}},
+{id:4,n:'GMT-Master II',c:'Sport',p:1460000,s:'Oystersteel · 40 mm · Red and blue bezel',o:{c:'#c9ced4',d:'#0d0d0d',b:'#c0392b',b2:'#1f4fa3',m:'#f2f2f2',dt:1}},
+{id:5,n:'Cosmograph Daytona',c:'Sport',p:1950000,s:'Oystersteel · 40 mm · White dial',o:{c:'#c9ced4',d:'#f1f1ee',b:'#222',m:'#222',sub:1}},
+{id:6,n:'Explorer',c:'Sport',p:890000,s:'Oystersteel · 36 mm · Black dial',o:{c:'#c9ced4',d:'#0d0d0d',b:'#c9ced4',m:'#f2f2f2'}},
+{id:7,n:'Air-King',c:'Sport',p:840000,s:'Oystersteel · 40 mm · Black dial',o:{c:'#c9ced4',d:'#0d0d0d',b:'#c9ced4',m:'#f2f2f2'}},
+{id:8,n:'Datejust 36',c:'Classic',p:980000,s:'Steel and gold · 36 mm · Blue dial',o:{c:'#c9ced4',d:'#1f3f8f',b:'#d4b062',m:'#f2f2f2',dt:1,fl:1}},
+{id:9,n:'Datejust 41',c:'Classic',p:1120000,s:'Oystersteel · 41 mm · Silver dial',o:{c:'#c9ced4',d:'#d9dde2',b:'#c9ced4',m:'#222',dt:1,fl:1}},
+{id:10,n:'Day-Date 40',c:'Classic',p:3800000,s:'18 ct yellow gold · 40 mm · Champagne dial',o:{c:'#d9b45a',d:'#e8d9a8',b:'#d9b45a',m:'#5a4410',dt:1}},
+{id:11,n:'Oyster Perpetual 36',c:'Classic',p:670000,s:'Oystersteel · 36 mm · Blue dial',o:{c:'#c9ced4',d:'#2f6fe0',b:'#c9ced4',m:'#f2f2f2'}}
+];
+const cats=['All','Dive','Sport','Classic'];
+const inr=n=>'₹'+new Intl.NumberFormat('en-IN').format(n);
+function watch(o){let m='',i,a,x,y,l='';
+for(i=0;i<12;i++){a=i*Math.PI/6;x=60+Math.sin(a)*22;y=70-Math.cos(a)*22;m+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${i%3?1.5:2.3}" fill="${o.m}"/>`}
+for(i=0;i<6;i++)l+=`<path d="M47 ${10+i*5.5}H73M47 ${110+i*5.5}H73" stroke="#000" stroke-opacity=".22"/>`;
+let bz=o.b2?`<path d="M25 70A35 35 0 0 1 95 70" fill="none" stroke="${o.b}" stroke-width="7"/><path d="M25 70A35 35 0 0 0 95 70" fill="none" stroke="${o.b2}" stroke-width="7"/>`:`<circle cx="60" cy="70" r="35" fill="none" stroke="${o.b}" stroke-width="7"/>`;
+if(o.fl)bz+=`<circle cx="60" cy="70" r="35" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="7" stroke-dasharray="1.6 2.2"/>`;
+if(o.t)bz+=`<circle cx="60" cy="70" r="35" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-dasharray="1 2.7"/>`;
+const h=(d,n,w,c)=>{const r=d*Math.PI/180;return `<path d="M60 70L${(60+Math.sin(r)*n).toFixed(1)} ${(70-Math.cos(r)*n).toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`};
+const sub=o.sub?'<circle cx="60" cy="57" r="6" fill="none" stroke="#777"/><circle cx="48" cy="74" r="6" fill="none" stroke="#777"/><circle cx="72" cy="74" r="6" fill="none" stroke="#777"/>':'';
+const dt=o.dt?'<rect x="73" y="66" width="9" height="8" fill="#fff"/><text x="77.5" y="72.6" font-size="6" text-anchor="middle" fill="#111" font-family="sans-serif">24</text>':'';
+return `<svg viewBox="0 0 120 150" aria-hidden="true"><path d="M44 40L48 4H72L76 40Z" fill="${o.c}"/><path d="M44 100L48 146H72L76 100Z" fill="${o.c}"/>${l}<rect x="98" y="64" width="7" height="12" rx="2" fill="${o.c}"/><circle cx="60" cy="70" r="41" fill="${o.c}"/><circle cx="60" cy="70" r="41" fill="none" stroke="#000" stroke-opacity=".25"/>${bz}<circle cx="60" cy="70" r="28.5" fill="${o.d}"/><circle cx="52" cy="60" r="16" fill="#fff" opacity=".07"/>${m}${sub}${dt}${h(-60,12,3.2,o.m)}${h(60,19,2.4,o.m)}${h(160,21,.9,'#d33')}<circle cx="60" cy="70" r="2.2" fill="${o.m}"/></svg>`}
+let cat='All',term='',cart={};const $=id=>document.getElementById(id);
+$('chips').innerHTML=cats.map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cat));renderGrid()};
+$('q').oninput=e=>{term=e.target.value.trim().toLowerCase();renderGrid()};
+function renderGrid(){const list=P.filter(x=>(cat==='All'||x.c===cat)&&(x.n+' '+x.c+' '+x.s).toLowerCase().includes(term));
+$('grid').innerHTML=list.length?list.map(x=>`<article class="card"><div class="tile" aria-hidden="true">${watch(x.o)}</div><div class="body"><span class="meta">${x.c}</span><h3>${x.n}</h3><p>${x.s}</p><div class="buy"><span class="price">${inr(x.p)}</span><button class="add" data-id="${x.id}" aria-label="Reserve ${x.n}">Reserve</button></div></div></article>`).join(''):'<p class="empty">No watches match. Try another word or choose All.</p>'}
+$('grid').onclick=e=>{const b=e.target.closest('.add');if(!b)return;cart[b.dataset.id]=1;count();b.textContent='Reserved';setTimeout(()=>b.textContent='Reserve',900)};
+P.forEach(x=>x.u='watch');
+const total=()=>Object.entries(cart).reduce((s,[id,q])=>s+P.find(x=>x.id==id).p*q,0);
+function count(){$('count').textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function openD(){$('drawer').classList.add('on');$('scrim').classList.add('on');$('drawer').setAttribute('aria-hidden','false');showCart();$('close').focus()}
+function closeD(){$('drawer').classList.remove('on');$('scrim').classList.remove('on');$('drawer').setAttribute('aria-hidden','true');$('open').focus()}
+$('open').onclick=openD;$('close').onclick=closeD;$('scrim').onclick=closeD;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeD()});
+
+function showCart(){
+  $('dtitle').textContent='Your reservations';
+  const ids=Object.keys(cart);
+  if(!ids.length){$('items').innerHTML='<p class="empty">No watches reserved yet. Choose one from the collection.</p>';$('foot').innerHTML='';return}
+  $('items').innerHTML=ids.map(id=>{const x=P.find(p=>p.id==id),q=cart[id];
+    return `<div class="line"><div><b>${x.n}</b><div class="meta">${inr(x.p)} / ${x.u}</div></div><b>${inr(x.p*q)}</b>
+    <div class="qty"><button data-a="-" data-id="${id}" aria-label="Decrease ${x.n}">−</button><span>${q}</span><button data-a="+" data-id="${id}" aria-label="Increase ${x.n}">+</button></div></div>`}).join('');
+  $('foot').innerHTML=`<div class="total"><span>Total</span><span>${inr(total())}</span></div><button class="btn" id="go" style="width:100%">Continue</button>`;
+  $('go').onclick=showCheckout;
+}
+$('items').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const id=b.dataset.id;
+  cart[id]+=b.dataset.a==='+'?1:-1;if(cart[id]<1)delete cart[id];count();showCart()};
+
+function showCheckout(){
+  $('dtitle').textContent='Your details';
+  $('items').innerHTML=`<label for="nm">Full name</label><input class="f" id="nm" autocomplete="name">
+  <label for="ph">Phone number</label><input class="f" id="ph" type="tel" autocomplete="tel">
+  <label for="ad">Address</label><input class="f" id="ad" autocomplete="street-address">
+  <label for="pay">Payment</label><select class="f" id="pay"><option>Bank transfer</option><option>Pay at our store</option></select>
+  <p class="err" id="err" role="alert"></p>`;
+  $('foot').innerHTML=`<div class="total"><span>Total</span><span>${inr(total())}</span></div><button class="btn" id="place" style="width:100%">Confirm reservation</button><button class="add" id="back" style="width:100%;margin-top:8px">Back to cart</button>`;
+  $('back').onclick=showCart;
+  $('place').onclick=()=>{
+    const n=$('nm').value.trim(),p=$('ph').value.trim(),a=$('ad').value.trim();
+    if(!n||!/^[0-9+\s-]{10,14}$/.test(p)||!a){$('err').textContent='Enter your name, a 10-digit phone number and your address.';return}
+    const id='ASV'+Math.floor(10000+Math.random()*90000),amt=total();
+    cart={};count();$('dtitle').textContent='Reservation confirmed';
+    $('items').innerHTML=`<h3 id="ok" tabindex="-1">Thank you, <span id="who"></span>.</h3><p>Reservation <b>${id}</b> for <b>${inr(amt)}</b> is held. Our team will call you to arrange payment and delivery.</p><p class="meta">This is a demo store, so nothing is reserved or shipped.</p>`;
+    $('who').textContent=n;$('foot').innerHTML='<button class="btn" id="done" style="width:100%">Back to the collection</button>';
+    $('done').onclick=closeD;$('ok').focus();
+  };
+}
+
+$('hart').innerHTML=[[watch(P[0].o),'left:14%;top:0;height:400px'],[watch(P[4].o),'right:0;bottom:0;height:230px;transform:rotate(10deg)']].map(([v,st])=>v.replace('<svg','<svg style="'+st+'"')).join('');
+renderGrid();
+</script></body></html>
